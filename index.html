@@ -5,11 +5,16 @@
 <nav><b>گل‌فروشی گل‌آرا</b><button id="manage">مدیریت <span id="badge"></span></button><button id="sound">صدا روشن</button><button id="qr">کد QR</button><small>آزمایشی</small></nav>
 <section class="shop">
 <div class="stage"><h1>گل‌فروشی گل‌آرا</h1><button id="hello" aria-label="گفت‌وگو با فروشنده"><span></span></button><button id="bird" aria-label="طوطی"></button>
-<div id="speech" hidden role="status"></div>
+<svg id="rig" viewBox="0 0 840 472" aria-hidden="true">
+ <defs><clipPath id="grip"><path d="M126 129 Q146 126 171 135 L193 166 188 176 Q207 184 197 194 L193 208 178 254 181 265 135 267 131 240 146 210 Q118 215 118 199 L124 182 Q109 175 142 157 L152 146 128 144Z"/></clipPath>
+ <linearGradient id="skin"><stop stop-color="#aa5431"/><stop offset=".18" stop-color="#e9905a"/><stop offset=".65" stop-color="#ffd19e"/><stop offset="1" stop-color="#c8744c"/></linearGradient></defs>
+<clipPath id="sleeve"><path d="M-22 -36 Q-18 -58 6 -52 Q25 -49 24 -25 L22 3 Q18 25 -5 21 Q-28 19 -22 -36Z"/></clipPath>
+ <g id="cuff"><g clip-path="url(#sleeve)"><image href="shop.webp" x="-652" y="-501" width="1470" height="826"/></g></g><clipPath id="skinClip"><path d="M-12 0 Q-11 -35 -8 -79 L8 -79 Q12 -27 13 0 Q0 16 -12 0"/></clipPath>
+ <g id="arm"><g clip-path="url(#skinClip)"><image href="shop.webp" x="-720" y="-485" width="1225" height="828" preserveAspectRatio="none"/><path d="M-13 -75H13V12H-13Z" opacity=".27" fill="url(#skin)"/></g></g> <g id="hand"><g transform="scale(.33333) translate(-154 -190)"><g clip-path="url(#grip)"><image href="shop.webp" x="-1320" y="-450" width="2520" height="1416" preserveAspectRatio="none"/></g></g></g></svg><div id="speech" hidden role="status"></div>
 <button id="art" aria-label="دیدن انتخاب‌ها"></button>
 <div id="modes"></div></div>
 <section class="panel stock"><h2>گل و تزئینات</h2><div id="list"></div><div id="pages"><button id="prev">❯</button><b></b><button id="next">❮</button></div></section>
 <section class="panel cart"><h2>خرید شما</h2><div id="rows"></div><div class="line">جمع <b id="total"></b></div><button id="order" class="primary">ثبت سفارش</button></section>
 </section></main>
 <dialog><button id="dismiss" aria-label="بستن">×</button><h2 id="title"></h2><div id="bill"></div><button class="primary"></button><button id="close">بازگشت</button></dialog>
-<script src="data.js"></script><script src="app.js"></script></body></html>
+<script src="data.js"></script><script src="levels.js"></script><script src="app.js"></script></body></html>
